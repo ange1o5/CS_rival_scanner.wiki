@@ -12,8 +12,8 @@ This project has been initiated to practice teamwork, python coding skills, proj
 
 ## Business requirements
 Using the Web application the user will be able to:
-* Receive info on live enemy's the most useable items on the current map.
-* Get information of live enemy's approximal KD / performance on the current map.
+* Receive info on current enemy's the most useable items on the current map.
+* Get information of current enemy's approximal KD / performance on the current map.
 * Get info on enemy's team economics based on live data.
 
 ## Business value
