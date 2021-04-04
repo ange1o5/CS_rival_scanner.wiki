@@ -1,9 +1,11 @@
 # General information about matchmaking (MM) mode in CS:GO
 The greatest part of common CS:GO players spend time in this game by playing matchmaking (MM) mode. As we know, there are two teams: counter-terrorists (CT) and terrorists (TT), in this game mode. One game consists of rounds, each of which starts similarly from 15 seconds buy-time.
 The main purpose of terrorists is to explode a bomb on one side (A or B side), which is planted previously there. In this case, TT wins this round. They also can win by killing all CTs. Counter-terrorists' most significant goal is to defend both sides from planting the bomb on it and staying alive. Every round continues not more than 1:56 seconds. If the time is out and the bomb was not planted, the win goes to the CT team. After planting the bomb, appears new 40 seconds counter before the bomb explosion. CT can win in this case only by defusing the bomb.
-# A description of the problem
+# Actually a description of the problem
 Every player can play in MM mode alone or with friends (the total amount of mates has to be up to 5, including the player). The thing is that every match is played against random enemies with +- the same skill level. It means that every time player plays this mode, at the very beginning, he
 doesn't know anything about his rivals. There are tons of different strategies for playing rounds, even on the same map. That's why at the beginning of each game, the player can only guess the moves of his enemies. So, it would be cool to have some information about opponents' skill, favorite playstyle (sniper, rifler, lurker, etc.), best weapons, and other useful information. In this case, it will be very efficient for players to have such information because now, according to info about rivals, he can predict more accurately what enemies will do. So,
 victory will become easier, and the player's strategic thinking will develop faster, increasing this player's skill level.
 # Our denouement of the problem
 So, we decided to formulate the research topic: The software development (website), giving advice to players based on analyzing rivals' statistics. Our software will get information about enemies via Steam API and/or some websites, give small descriptions of each enemy's main points of statistics, and interact with the player throughout the website to give advice.
+
+
