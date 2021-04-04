@@ -40,10 +40,6 @@ _We will use_ __json__ _format, which is good to use while working with_ __Pytho
 * Arrays are represented as an array with the name of the type of the objects in the array (ie. an object named "items" containing an array of objects of type "item" would be represented as an object named "items" containing an array named "item" containing several objects following the "item" structure).
 * Null is represented as JSON's null.
 
-
-
-...
-
 # Python module example
 #### request.py:
 ```
@@ -90,3 +86,7 @@ data = json.loads(response)
     }
 }
 ```
+
+# roflanEbalo
+
+...
