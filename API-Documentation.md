@@ -16,7 +16,10 @@ _We will use_ __ISteamUserStats__ _that can give us statistics of certain player
 #### GetUserStatsForGame (v0002)
 Gets the list of stats that the specified user has set in an app.
 
-Example URL: `http://api.steampowered.com/ISteamUserStats/GetUserStatsForGame/v0002/?appid=<<ID>>&key=<<KEY>>&steamid=<<STEAMID>>`
+Example URL:
+```
+http://api.steampowered.com/ISteamUserStats/GetUserStatsForGame/v0002/?appid=<<ID>>&key=<<KEY>>&steamid=<<STEAMID>>
+```
 
 #### Arguments:
 * ID
