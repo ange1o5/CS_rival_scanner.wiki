@@ -1,0 +1,11 @@
+# General information about matchmaking (MM) mode in CS:GO
+The most part of common CS:GO players spends time in this game by playing matchmaking (MM) mode. As we know, there are 2 teams: counter-terrorists (CT) and terrorists (TT) in this game mode. One game consist of rounds, each of which starts similarly from 15 seconds buy-time.
+The main purpose of terrorists is to explode bomb on one of the sides (A or B side), which is planted previously there. In this case TT win this round. They also can win by killing all CT's. The most significant goal for counter-terrorists is to defend both sides from planting bomb on it, and also to stay alive. Every round continues not more than 1:56 seconds. If the time is out and bomb was not planted, win goes to CT team. After planting the bomb, appears new 40 seconds counter before bomb explosion. CT can win in this case only by defusing the bomb.
+# Actually a description of the problem
+Every player can play in MM mode alone, or with friends (total amount of mates has to be up to 5 including player). The thing is that every match is played against random enemies with +- the same skill level. It means that every time player plays this mode, at the very beginning he
+doesn't know anything about his rivals. There are tons of different strategies of playing rounds even on the same map. That's why at the beginning of each game player can only guess the moves of his enemies. So, it would be cool to have some information about opponents' skill, favorite play style (sniper, rifler, lurker, etc.), best weapons and other useful information. In this case it will be very efficient for player to have such information because now, according to info about rivals, he can predict more accurately what enemies are going to do. So,
+victory will became easier and the player's strategical thinking will develop faster, what means increasing skill level of this player.
+# Our denouement of the problem
+So, we decided to formulate topic of research in this way: The software development (website), which will give advices to player, based on analyzing rivals statistics. Our software will get information about enemies via Steam API and/or some websites, give small description of main points of statistic of each enemy, and interact with player throughout website to give advices.
+
+
