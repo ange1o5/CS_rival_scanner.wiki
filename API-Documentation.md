@@ -45,9 +45,14 @@ _We will use_ __json__ _format, which is good to use while working with_ __Pytho
 ...
 
 # Python module example
-#### URL-request:
+#### request.py:
 ```
-http://api.steampowered.com/ISteamUserStats/GetUserStatsForGame/v0002/?appid=730&key=<<KEY>>&steamid=<<PROFILEID>>
+from urllib.request import urlopen
+import json
+
+url = http://api.steampowered.com/ISteamUserStats/GetUserStatsForGame/v0002/?appid=730&key=<<KEY>>&steamid=<<PROFILEID>>
+response = urlopen(url).read()
+data = json.loads(response)
 ```
 #### Result file:
 ```
