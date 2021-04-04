@@ -14,7 +14,7 @@ _We will use_ __ISteamUserStats__ _that can give us statistics of certain player
 
 ### ISteamUserStats: Interfaces and method that will be used
 #### GetUserStatsForGame (v0002)
-Returns a list of achievements for this user by app id
+Gets the list of stats that the specified user has set in an app.
 
 Example URL: `http://api.steampowered.com/ISteamUserStats/GetUserStatsForGame/v0002/?appid=<<ID>>&key=<<KEY>>&steamid=<<STEAMID>>`
 
