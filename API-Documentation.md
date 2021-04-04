@@ -12,21 +12,21 @@ For our project we will use SteamAPI. Valve provides these APIs so website devel
 
 _We will use_ __ISteamUserStats__ _that can give us statistics of certain player._
 
-## ISteamUserStats: Interfaces and method that will be used
-### GetUserStatsForGame (v0002)
+### ISteamUserStats: Interfaces and method that will be used
+#### GetUserStatsForGame (v0002)
 Returns a list of achievements for this user by app id
 
 Example URL: `http://api.steampowered.com/ISteamUserStats/GetUserStatsForGame/v0002/?appid=<<ID>>&key=<<KEY>>&steamid=<<STEAMID>>`
 
-### Arguments
-#### ID
-* The ID for the game you're requesting, in our case it is "Counter Strike: Global Offensive", which id is `730`.
-#### KEY
-* Your API key.
-#### STEAMID
-* 64 bit Steam ID to return friend list for.
-#### l (Optional)
-* Language. If specified, it will return language data for the requested language.
+#### Arguments:
+* ID
+> The ID for the game you're requesting, in our case it is "Counter Strike: Global Offensive", which id is `730`.
+* KEY
+> Your API key.
+* STEAMID
+> 64 bit Steam ID to return friend list for.
+* l (Optional)
+> Language. If specified, it will return language data for the requested language.
 
 ## Format can be any of:
 * json - The output will be returned in the JSON format
@@ -44,4 +44,44 @@ _We will use_ __json__ _format, which is good to use while working with_ __Pytho
 
 ...
 
-Python module example
+# Python module example
+#### URL-request:
+```
+http://api.steampowered.com/ISteamUserStats/GetUserStatsForGame/v0002/?appid=730&key=<<KEY>>&steamid=<<PROFILEID>>
+```
+#### Result file:
+```
+{
+    "playerstats": {
+        "steamID": "7656-EDITED-OUT",
+        "gameName": "ValveTestApp260",
+        "stats": [
+            {
+                "name": "total_kills",
+                "value": 110527
+            },
+            {
+                "name": "total_deaths",
+                "value": 95930
+            },
+            {
+                "name": "total_time_played",
+                "value": 5784386
+            },
+            {
+                "name": "total_planted_bombs",
+                "value": 2726
+            },
+            {
+                "name": "total_defused_bombs",
+                "value": 594
+            },
+            {
+                "name": "total_wins",
+                "value": 26937
+            },
+            ...
+        ]
+    }
+}
+```
