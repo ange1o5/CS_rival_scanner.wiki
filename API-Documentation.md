@@ -50,7 +50,7 @@ url = http://api.steampowered.com/ISteamUserStats/GetUserStatsForGame/v0002/?app
 response = urlopen(url).read()
 data = json.loads(response)
 ```
-#### Result file:
+#### data:
 ```
 {
     "playerstats": {
