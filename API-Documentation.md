@@ -24,7 +24,7 @@ Example URL: `http://api.steampowered.com/ISteamUserStats/GetUserStatsForGame/v0
 * KEY
 > Your API key.
 * STEAMID
-> 64 bit Steam ID to return friend list for.
+> SteamID of user
 * l (Optional)
 > Language. If specified, it will return language data for the requested language.
 
@@ -40,7 +40,7 @@ _We will use_ __json__ _format, which is good to use while working with_ __Pytho
 * Arrays are represented as an array with the name of the type of the objects in the array (ie. an object named "items" containing an array of objects of type "item" would be represented as an object named "items" containing an array named "item" containing several objects following the "item" structure).
 * Null is represented as JSON's null.
 
-# roflanEbalo
+
 
 ...
 
