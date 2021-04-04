@@ -17,7 +17,7 @@ Using the Web application the user will be able to:
 * Get info on enemy's team economics based on live data.
 
 ## Business value
-The project is completely free and open-source and created for studying purposes, so no outcome won't be received by developers except some hard and soft skills for project development.
+The project is completely free and open-source and created for studying purposes, so no outcome won't be received by developers except some hard and soft skills for project development. The project has the potential for monitization.
 
 ## Special Issues or Constraints
 The front-end, back-end, and documentation decoration issues should be done by 17.05.21
