@@ -86,7 +86,3 @@ data = json.loads(response)
     }
 }
 ```
-
-# roflanEbalo
-
-...
